@@ -1,6 +1,6 @@
-**Dev5ps** 팀의 페이지에 오신 것을 환영합니다. :relaxed:
+**Wizard of 5z** 팀의 페이지에 오신 것을 환영합니다. :relaxed:
 
-# Dev5ps 팀의 구성원
+# Wizard of 5z 팀의 구성원
 
 <div align="center">
 
